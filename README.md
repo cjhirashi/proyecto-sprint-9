@@ -9,7 +9,7 @@
 
 ## 🚀 Descripción
 
-Proyecto del **Sprint 9** del programa de Ciencia de Datos. Desarrollo de un modelo de **Machine Learning** para clasificar clientes de Megaline y recomendar el plan óptimo (**Smart** o **Ultra**). El modelo debe alcanzar una exactitud mínima de **0.75**.
+Proyecto de TripleTen (programa de Ciencia de Datos). Desarrollo de un modelo de **Machine Learning** para clasificar clientes de Megaline y recomendar el plan óptimo (**Smart** o **Ultra**). El modelo debe alcanzar una exactitud mínima de **0.75**.
 
 ---
 
@@ -144,8 +144,8 @@ El modelo supera el umbral de éxito del proyecto (**accuracy ≥ 0.75**) y perm
 1. **Clonar repositorio**
 
    ```bash
-   git clone https://github.com/cjhirashi/proyecto-sprint-9.git
-   cd proyecto-sprint-9
+   git clone https://github.com/cjhirashi/ds-recomendacion-plan-megaline.git
+   cd ds-recomendacion-plan-megaline
    ```
 
 2. **Crear entorno con Conda**
